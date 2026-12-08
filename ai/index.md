@@ -25,6 +25,8 @@ nav_enabled: false
 
 [8) ChatGPT](slides/08-chatgpt-with-captions.pdf)
 
+[9) The future of AI](slides/09-the-future-of-ai-with-captions.pdf)
+
 <h3 style="margin-bottom: 1em;">Without captions</h3>
 
 [1) Intro](slides/01-intro-without-captions.pdf)
@@ -42,3 +44,5 @@ nav_enabled: false
 [7) ChatGPT](slides/07-chatgpt-without-captions.pdf)
 
 [8) ChatGPT](slides/08-chatgpt-without-captions.pdf)
+
+[9) The future of AI](slides/09-the-future-of-ai-without-captions.pdf)
